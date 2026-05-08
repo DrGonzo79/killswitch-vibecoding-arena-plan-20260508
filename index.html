@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Killswitch — Live Vibecoding Arena Build Plan</title>
+  <meta name="description" content="A build plan and static prototype for Killswitch, a live competitive vibe-coding arena." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand"><span class="bolt">⌁</span> Killswitch</div>
+      <div class="navlinks">
+        <a href="docs/PRD.md">PRD</a>
+        <a href="docs/GTM.md">GTM</a>
+        <a href="research/notes.md">Research</a>
+      </div>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Programming as spectacle</p>
+        <h1>Four builders. One ticking clock. Thousands of viewers changing the rules.</h1>
+        <p class="lede">Killswitch is a live competitive vibe-coding arena where developers battle to ship working software while the audience votes on twists and an AI caster explains every clutch decision.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#prototype">View prototype</a>
+          <a class="button ghost" href="docs/ROADMAP.md">90-day roadmap</a>
+        </div>
+      </div>
+      <div class="arena-card" aria-label="Live match mockup">
+        <div class="arena-top">
+          <span class="live-dot"></span><strong>LIVE: API Boss Fight</strong><span>24:18 left</span>
+        </div>
+        <div class="screens">
+          <div class="screen leader"><span>Maya</span><code>tests: 18/21 ✓</code></div>
+          <div class="screen"><span>Devon</span><code>ship log: auth refactor</code></div>
+          <div class="screen"><span>Iris</span><code>build: warning storm</code></div>
+          <div class="screen"><span>Noah</span><code>AI agent: retrying</code></div>
+        </div>
+        <div class="ai-caster"><strong>AI Caster:</strong> Maya is trading polish for reliable tests — the exact move you make when the audience just voted “production mode.”</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="kpis">
+      <article><span>Opportunity</span><strong>9/10</strong><p>Exceptional timing around AI-assisted coding + live competition.</p></article>
+      <article><span>Execution</span><strong>3/10</strong><p>Start as a show stack; avoid custom IDE until retention is proven.</p></article>
+      <article><span>Revenue</span><strong>$1M–$10M</strong><p>ARR potential via sponsors, premium replays, and private events.</p></article>
+      <article><span>Critical gate</span><strong>15 min</strong><p>Average watch time threshold before deeper platform investment.</p></article>
+    </section>
+
+    <section id="prototype" class="section split">
+      <div>
+        <p class="eyebrow">Operator dashboard</p>
+        <h2>Run the match like a control room, not a coding website.</h2>
+        <p>The MVP dashboard gives producers the only controls that matter: timer, vote prompts, contestant status, AI commentary approval, and sponsor-safe replay markers.</p>
+        <ul class="checklist">
+          <li>Open a 90-second audience vote</li>
+          <li>Push a scoreboard overlay into OBS</li>
+          <li>Approve AI explainers before they hit stream</li>
+          <li>Mark clips for YouTube, TikTok, and sponsor reports</li>
+        </ul>
+      </div>
+      <div class="dashboard">
+        <div class="dash-head"><strong>Producer Console</strong><span>Round 2 / 3</span></div>
+        <div class="vote-box">
+          <span>Audience Modifier Vote</span>
+          <h3>What chaos hits next?</h3>
+          <button data-vote="legacy">Legacy API only</button>
+          <button data-vote="dark">No docs for 5 minutes</button>
+          <button data-vote="bonus">Bonus: mobile view</button>
+          <div class="bar"><span style="width:62%"></span></div>
+          <small><b id="voteCount">3,842</b> votes · winning: Legacy API only</small>
+        </div>
+        <div class="contestants" id="contestants"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Business model</p>
+      <h2>Media first, platform second, sponsor engine throughout.</h2>
+      <div class="ladder">
+        <article><span>Free</span><h3>Weekly Tournament Highlights</h3><p>Lead magnet: best moments, code links, AI breakdowns.</p></article>
+        <article><span>Free</span><h3>Public Coding Battles</h3><p>Live viewing, voting, Discord, leaderboard browsing.</p></article>
+        <article><span>$10/mo</span><h3>Premium Pro Battles</h3><p>Exclusive tournaments, AI replay analysis, archives.</p></article>
+        <article><span>$5K–$50K</span><h3>Sponsored Tournaments</h3><p>Developer-tool brands replace passive conference booths with measurable attention.</p></article>
+      </div>
+    </section>
+
+    <section class="section split reverse">
+      <div class="mock-phone">
+        <div class="phone-top">Viewer vote</div>
+        <h3>Boss modifier unlocked</h3>
+        <p>“Legacy API only” won. Contestants lose SDK access for five minutes.</p>
+        <div class="poll"><span>Legacy API only</span><b>62%</b></div>
+        <div class="poll dim"><span>No docs</span><b>24%</b></div>
+        <div class="poll dim"><span>Mobile bonus</span><b>14%</b></div>
+      </div>
+      <div>
+        <p class="eyebrow">Why now</p>
+        <h2>AI coding made the work faster; esports mechanics make it watchable.</h2>
+        <p>Public research signals point to fast-growing AI coding interest, strong GitHub/Copilot keyword demand, and enough developer-community density to recruit contestants and early viewers. The first mover that learns match pacing can own the “programming-as-spectacle” category.</p>
+        <div class="signal-grid">
+          <span>10 Reddit communities</span><span>14 YouTube channels/themes</span><span>GitHub Copilot ~673K keyword volume</span><span>GTM score 9/10</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Killswitch build plan</strong>
+    <span>Summarized from the public Ideabrowser idea page. Not investment advice.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
